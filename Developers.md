@@ -1,3 +1,7 @@
+## Things to know
+
+Almost everything related to libratbag has to run as root to access the hidraw device nodes, create a DBus service, etc. You **can** work around this by changing permissions but this documentation will just assume you're running as root.
+
 ## Debugging with `ratbagctl.devel`
 
 This helper tool is a python wrapper around `ratbagd.devel`, a custom ratbagd that uses the git sha in the dbus name to avoid clashes with the system-wide ratbagd. `ratbagctl.devel` starts that ratbagd, runs the command and terminates it again after. This allows for quick testing without requiring install/restart service cycles.
