@@ -29,3 +29,13 @@ Appending `-v`, `-vv`, `-vvv` etc. passes down the verbosity level to ratbagd an
     ratbag debug: device has adjustable dpi
     ...
 
+
+## Debugging with `ratbag-command`
+
+This helper tool is a python wrapper around the libratbag (static) library
+itself. Because it skips the DBus intermediate layer, it is useful when
+adding new features to the library or when debugging potential bugs in the
+DBus layer. Its arguments are the same as the ones from `ratbagctl`, use
+`--help` to get a list of supported arguments.
+
+    > sudo ./build/ratbag-command list
