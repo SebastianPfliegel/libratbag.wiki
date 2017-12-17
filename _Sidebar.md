@@ -1,0 +1,2 @@
+* **[[Installation|Installation]]**
+* **[[Contributing|Contributing]]**
