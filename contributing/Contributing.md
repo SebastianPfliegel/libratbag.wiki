@@ -9,4 +9,4 @@ If you think the bug occurs in the GUI application *Piper* create an issue in [P
 
 ## Pull Requests
 
-Before creating a [pull request](https://github.com/libratbag/libratbag/pulls) make sure that the contribution complies to our [license](https://github.com/libratbag/libratbag/blob/master/COPYING). Also, make sure that you don't violate any third party licenses, EULAs and NDOs.
+Before creating a [pull request](https://github.com/libratbag/libratbag/pulls) make sure that the contribution complies to our [license](https://github.com/libratbag/libratbag/blob/master/COPYING). Also, make sure that you don't violate any third party licenses, EULAs and NDAs.
